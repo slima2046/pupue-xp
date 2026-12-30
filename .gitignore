@@ -1,8 +1,2 @@
-*.exe
 *.log
 log.txt
-music.mp3
-img/*
-!img/README.md
-menu/*
-!menu/README.md
